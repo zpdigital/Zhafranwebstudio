@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="Zhafran Website Studio melayani jasa pembuatan Landing Page, Website, Undangan Digital, dan Aplikasi Kasir Digital (POS) profesional untuk UMKM. Sekali bayar, tanpa biaya bulanan!">
+    <meta name="keywords" content="jasa pembuatan website, jasa landing page, aplikasi kasir digital, sistem kasir UMKM, jasa website murah, undangan digital, zhafran printing, zhafran website studio, zhafran digital interface, manado">
+    <meta name="author" content="Zhafran Website Studio">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="Zhafran Website Studio - Solusi Digital UMKM">
+    <meta property="og:description" content="Tingkatkan omzet bisnis Anda dengan Landing Page Elegan & Sistem Kasir Digital Pintar. Konsultasi Gratis!">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="image_0.png"> <title>Zhafran Website Studio - Solusi Digital UMKM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* === RESET & GLOBAL VARIABLES === */
+        :root {
+            --primary: #1e3a8a; /* Biru Tua Navy */
+            --secondary: #3b82f6; /* Biru Terang */
+            --accent: #f97316; /* Oranye/Emas */
+            --bg-light: #f8fafc;
+            --text-dark: #0f172a;
+            --text-gray: #475569;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--bg-light); color: var(--text-dark); line-height: 1.6; }
+        a { text-decoration: none; color: inherit; }
+
+        /* === NAVBAR === */
+        nav {
+            background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px);
+            position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); padding: 12px 5%;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .nav-logo h1 { margin: 0; font-size: 18px; font-weight: 900; background: linear-gradient(90deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; line-height: 1.1;}
+        .nav-logo .subtitle { display: block; font-size: 9px; font-weight: 700; color: var(--text-gray); letter-spacing: 2px; margin-top: 2px;}
+        .nav-logo .powered { display: block; font-size: 7px; font-weight: 600; color: #94a3b8; letter-spacing: 0.5px; margin-top: 1px;}
+        
+        .nav-links { display: flex; gap: 20px; align-items: center;}
+        .nav-links a { font-size: 13px; font-weight: 600; color: var(--text-gray); transition: 0.3s; }
+        .nav-links a:hover { color: var(--secondary); }
+        .btn-nav-wa { background: var(--primary); color: white !important; padding: 8px 15px; border-radius: 20px; font-weight: 700; }
+
+        /* === HERO SECTION === */
+        .hero {
+            padding: 130px 5% 80px 5%; background: linear-gradient(135deg, #ffffff 0%, #eff6ff 100%);
+            text-align: center; position: relative; overflow: hidden;
+        }
+        .hero h2 { font-size: 38px; font-weight: 900; line-height: 1.2; margin-bottom: 20px; color: var(--text-dark); }
+        .hero h2 span { color: var(--secondary); }
+        .hero p { font-size: 16px; color: var(--text-gray); max-width: 600px; margin: 0 auto 30px auto; font-weight: 500; }
+        .btn-main { display: inline-block; background: var(--secondary); color: white; padding: 15px 30px; border-radius: 30px; font-size: 16px; font-weight: 800; box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3); transition: transform 0.3s; }
+        .btn-main:hover { transform: translateY(-3px); }
+
+        /* === GLOBAL SECTION === */
+        .section { padding: 80px 5%; text-align: center; }
+        .section-title { font-size: 28px; font-weight: 800; color: var(--primary); margin-bottom: 10px; }
+        .section-subtitle { font-size: 14px; color: var(--text-gray); font-weight: 500; max-width: 700px; margin: 0 auto 40px auto; }
+        
+        /* === TENTANG KAMI === */
+        .about-content { background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); text-align: left; max-width: 800px; margin: auto; border-top: 5px solid var(--secondary); }
+        .about-content p { margin-bottom: 15px; font-size: 15px; color: var(--text-gray); line-height: 1.8; }
+        .about-content strong { color: var(--primary); }
+
+        /* === LAYANAN KAMI === */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1000px; margin: auto; }
+        .service-card { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.03); text-align: left; transition: 0.3s; border: 1px solid #e2e8f0; }
+        .service-card:hover { transform: translateY(-5px); box-shadow: 0 15px 40px rgba(0,0,0,0.08); }
+        .srv-icon { font-size: 40px; margin-bottom: 20px; display: inline-block; padding: 15px; background: #eff6ff; border-radius: 15px; }
+        .service-card h3 { font-size: 20px; font-weight: 800; color: var(--primary); margin-bottom: 15px; }
+        .service-card ul { padding-left: 20px; color: var(--text-gray); font-size: 14px; font-weight: 600; line-height: 1.8; }
+
+        /* === TARGET BISNIS === */
+        .tags-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 800px; margin: auto; }
+        .badge { background: white; color: var(--primary); font-size: 13px; font-weight: 700; padding: 10px 20px; border-radius: 30px; border: 2px solid #bfdbfe; box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
+
+        /* === PORTOFOLIO === */
+        .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; max-width: 900px; margin: auto; }
+        .porto-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.05); text-align: left; border: 1px solid #e2e8f0; }
+        .porto-img { background: #e2e8f0; height: 180px; display: flex; align-items: center; justify-content: center; font-size: 50px; }
+        .porto-info { padding: 20px; }
+        .porto-info h4 { font-size: 16px; font-weight: 800; color: var(--text-dark); margin-bottom: 5px; }
+        .porto-info p { font-size: 12px; color: var(--text-gray); margin-bottom: 15px; }
+        .btn-porto { display: inline-block; background: #eff6ff; color: var(--secondary); padding: 8px 15px; border-radius: 8px; font-size: 12px; font-weight: 700; border: 1px solid #bfdbfe; transition: 0.3s;}
+        .btn-porto:hover { background: var(--secondary); color: white; }
+
+        /* === TESTIMONI === */
+        .testi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; max-width: 1000px; margin: auto; }
+        .testi-card { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.03); text-align: left; position: relative; border: 1px solid #e2e8f0; }
+        .testi-quote { font-size: 50px; color: #dbeafe; position: absolute; top: 10px; right: 20px; line-height: 1; font-family: serif; font-weight: 900;}
+        .testi-text { font-size: 13px; font-weight: 500; color: var(--text-gray); font-style: italic; margin-bottom: 20px; position: relative; z-index: 2;}
+        .testi-author { display: flex; align-items: center; gap: 12px; border-top: 1px solid #f1f5f9; padding-top: 15px;}
+        .testi-avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--secondary); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 16px;}
+        .testi-name { font-size: 14px; font-weight: 800; color: var(--text-dark); line-height: 1.2;}
+        .testi-biz { font-size: 10px; color: var(--text-gray); text-transform: uppercase; font-weight: 600;}
+
+        /* === GARANSI === */
+        .guarantee { background: #fff7ed; border: 2px dashed var(--accent); max-width: 700px; margin: 40px auto 0 auto; padding: 20px; border-radius: 15px; display: flex; align-items: center; justify-content: center; gap: 15px; }
+        .guarantee span { font-size: 30px; }
+        .guarantee p { margin: 0; font-size: 15px; font-weight: 800; color: #c2410c; text-transform: uppercase; }
+
+        /* === FOOTER / HUBUNGI KAMI === */
+        footer { background: var(--primary); color: white; padding: 60px 5% 40px 5%; text-align: center; margin-top: 20px; }
+        .footer-logo h2 { font-size: 24px; font-weight: 900; letter-spacing: 1px; margin: 0;}
+        .footer-logo span { display: block; font-size: 12px; font-weight: 600; letter-spacing: 2px; opacity: 0.8; margin-top: 5px; text-transform: uppercase;}
+        .footer-logo .powered { font-size: 10px; color: #93c5fd; letter-spacing: 1px; margin-top: 10px; display: inline-block; padding: 3px 10px; border: 1px solid rgba(255,255,255,0.2); border-radius: 20px;}
+        
+        .footer-cta { margin: 40px 0; }
+        .footer-cta h3 { font-size: 20px; font-weight: 800; margin-bottom: 10px; }
+        .footer-cta p { font-size: 14px; opacity: 0.8; margin-bottom: 25px; }
+        
+        /* Ikon Sosial Media (FB, IG, WA) */
+        .social-links { display: flex; justify-content: center; gap: 15px; margin-bottom: 30px; }
+        .social-links a { display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; background: rgba(255,255,255,0.1); border-radius: 50%; transition: 0.3s; border: 1px solid rgba(255,255,255,0.2);}
+        .social-links a:hover { background: var(--secondary); transform: translateY(-5px); border-color: var(--secondary);}
+        .social-links svg { width: 22px; height: 22px; fill: white; }
+
+        .copyright { font-size: 12px; opacity: 0.5; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; }
+
+        /* === FLOATING WA BUTTON === */
+        .wa-float { position: fixed; bottom: 30px; right: 30px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; box-shadow: 0 10px 20px rgba(37, 211, 102, 0.4); z-index: 1000; transition: 0.3s; }
+        .wa-float:hover { transform: scale(1.1); }
+        .wa-float svg { width: 35px; height: 35px; fill: white; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h2 { font-size: 28px; }
+            .section { padding: 50px 5%; }
+            .wa-float { bottom: 20px; right: 20px; width: 50px; height: 50px; }
+            .wa-float svg { width: 30px; height: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-logo">
+            <h1>ZHAFRAN</h1>
+            <span class="subtitle">WEBSITE STUDIO</span>
+            <span class="powered">Powered by Zhafran Printing</span>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Beranda</a>
+            <a href="#about">Tentang Kami</a>
+            <a href="#services">Layanan</a>
+            <a href="#portfolio">Portofolio</a>
+            <a href="#contact" class="btn-nav-wa">Hubungi Kami</a>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <h2>Solusi Digital<br><span>Profesional & Terpercaya.</span></h2>
+        <p>Kami membantu UMKM naik kelas dengan Website dan Sistem Kasir berkualitas tinggi. Tinggalkan cara manual, saatnya bisnis Anda bekerja secara otomatis!</p>
+        <a href="#contact" class="btn-main">Mulai Konsultasi Gratis</a>
+    </header>
+
+    <section id="about" class="section">
+        <h2 class="section-title">Tentang Kami</h2>
+        <p class="section-subtitle">Mengenal lebih dekat rekam jejak perjalanan kami.</p>
+        
+        <div class="about-content">
+            <p>Perjalanan kami berawal dari <strong>Zhafran Printing</strong> pada tahun 2020, di mana kami telah dipercaya melayani berbagai kebutuhan cetak dan promosi fisik untuk ratusan pelaku usaha. Menyongsong era modern, kami kemudian berekspansi dengan mendirikan <strong>Zhafran Digital Interface</strong>, sebuah layanan pembuatan Undangan Digital berbasis <em>website</em> yang sukses berjalan selama setahun terakhir dan kini telah memiliki jaringan <em>reseller</em> yang solid di berbagai daerah.</p>
+            
+            <p>Berbekal pengalaman matang di dunia desain fisik dan digital tersebut, kami menyadari bahwa kebutuhan digitalisasi UMKM saat ini jauh lebih luas. Oleh karena itu, kami dengan bangga meluncurkan <strong>Zhafran Website Studio</strong> sebagai solusi paripurna untuk mendigitalisasi bisnis Anda—mulai dari pembuatan <em>Landing Page</em> (Brosur Digital 24 Jam) yang elegan, hingga Aplikasi Kasir Pintar yang canggih namun sangat mudah digunakan.</p>
+            
+            <p>Tetap membawa nilai inti dari pendahulunya, kami berkomitmen memberikan sistem berkelas premium dengan harga yang bersahabat untuk UMKM, yaitu sistem <strong>Sekali Bayar</strong> tanpa biaya langganan bulanan yang memberatkan. Kesuksesan bisnis Anda adalah prioritas utama kami!</p>
+        </div>
+    </section>
+
+    <section id="services" class="section" style="background: white;">
+        <h2 class="section-title">Layanan Kami</h2>
+        <p class="section-subtitle">Aset digital terbaik untuk meningkatkan kredibilitas & penjualan Anda.</p>
+        
+        <div class="services-grid">
+            <div class="service-card" style="border-top: 5px solid var(--secondary);">
+                <div class="srv-icon">🌐</div>
+                <h3>Website / Landing Page</h3>
+                <ul>
+                    <li>Desain Elegan, Modern & Profesional</li>
+                    <li>Desain 100% Sesuai Keinginan (Custom)</li>
+                    <li>Tampilan Sempurna di HP & Laptop</li>
+                    <li>Tombol Order Langsung ke WhatsApp</li>
+                    <li>Loading Super Cepat Anti Lemot</li>
+                </ul>
+            </div>
+            <div class="service-card" style="border-top: 5px solid #06b6d4;">
+                <div class="srv-icon">📠</div>
+                <h3>Sistem Kasir Digital (POS)</h3>
+                <ul>
+                    <li>Kirim Nota / Struk Otomatis via WA</li>
+                    <li>Manajemen Antrean / Pesanan Rapi</li>
+                    <li>Rekap Pendapatan & Omzet Otomatis</li>
+                    <li>Sistem Ringan (Bisa di HP/Tablet)</li>
+                    <li><strong>Sekali Bayar! (Tanpa biaya bulanan)</strong></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Cocok Untuk Bisnis Anda</h2>
+        <p class="section-subtitle">Sistem kami sangat fleksibel dan dapat di-custom untuk berbagai jenis usaha:</p>
+        
+        <div class="tags-container">
+            <div class="badge">Bridal & Makeup Artist (MUA)</div>
+            <div class="badge">Bisnis Percetakan</div>
+            <div class="badge">Jasa Laundry</div>
+            <div class="badge">Coffee Shop / Kafe</div>
+            <div class="badge">Klinik Kecantikan & Skincare</div>
+            <div class="badge">Barbershop & Salon SPA</div>
+            <div class="badge">Cuci Mobil & Motor</div>
+            <div class="badge">Jasa Fotografi & Studio</div>
+            <div class="badge">Toko Online / Retail / Distro</div>
+            <div class="badge">Catering & Bakery</div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section" style="background: white;">
+        <h2 class="section-title">Hasil Karya Kami</h2>
+        <p class="section-subtitle">Silakan coba dan mainkan demo sistem yang telah kami buat.</p>
+        
+        <div class="portfolio-grid">
+            <div class="porto-card">
+                <div class="porto-img">💍</div>
+                <div class="porto-info">
+                    <h4>Website Undangan & Bridal</h4>
+                    <p>Contoh Landing Page elegan untuk bisnis Bridal atau Pembuatan Undangan Digital.</p>
+                    <a href="https://zpdigital.github.io/demo-zpmuabridal/" target="_blank" class="btn-porto">Lihat Demo Web</a>
+                </div>
+            </div>
+            <div class="porto-card">
+                <div class="porto-img">📊</div>
+                <div class="porto-info">
+                    <h4>Sistem Kasir & Manajemen</h4>
+                    <p>Contoh aplikasi Kasir Pintar (Laundry/Agen) dengan fitur kirim Nota WhatsApp.</p>
+                    <a href="https://zpdigital.github.io/SistemKasir-manajemen/" target="_blank" class="btn-porto">Coba Aplikasi Kasir</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Apa Kata Mereka?</h2>
+        <p class="section-subtitle">Ulasan dari klien yang telah mempercayakan bisnisnya kepada kami.</p>
+        
+        <div class="testi-grid">
+            <div class="testi-card">
+                <div class="testi-quote">"</div>
+                <div class="testi-text">"Sejak pakai sistem kasir dari Zhafran Studio, rekap omzet Laundry jadi gampang banget. Pelanggan juga makin seneng karena notanya langsung masuk ke WA mereka. Keren!"</div>
+                <div class="testi-author">
+                    <div class="testi-avatar">R</div>
+                    <div>
+                        <div class="testi-name">Bapak Rahmat</div>
+                        <div class="testi-biz">Owner Bisnis Laundry</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card">
+                <div class="testi-quote">"</div>
+                <div class="testi-text">"Landing Page-nya elegan banget dan pas sesuai keinginan! Omzet studio foto & MUA saya naik drastis karena calon klien langsung terhubung ke WA dengan mudah."</div>
+                <div class="testi-author">
+                    <div class="testi-avatar">S</div>
+                    <div>
+                        <div class="testi-name">Ibu Sinta</div>
+                        <div class="testi-biz">Bridal & Makeup Artist</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card">
+                <div class="testi-quote">"</div>
+                <div class="testi-text">"Sangat recommended! Desain responsif, gak lemot, dan yang paling penting harganya sangat bersahabat untuk UMKM karena gak ada biaya bulanan lagi."</div>
+                <div class="testi-author">
+                    <div class="testi-avatar">A</div>
+                    <div>
+                        <div class="testi-name">Mas Andi</div>
+                        <div class="testi-biz">Owner Percetakan</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="guarantee">
+            <span>🤝</span>
+            <p>Garansi Aman:<br>Pembayaran Dilakukan Saat Proyek / Website Selesai!</p>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-logo">
+            <h2>ZHAFRAN</h2>
+            <span>WEBSITE STUDIO</span>
+            <span class="powered">Powered by Zhafran Printing</span>
+        </div>
+        
+        <div class="footer-cta">
+            <h3>Mari Majukan Bisnis Anda Bersama Kami</h3>
+            <p>Konsultasikan kebutuhan Website atau Kasir Digital Anda secara Gratis!</p>
+            
+            <div class="social-links">
+                <a href="https://www.facebook.com/share/1JVqUtRMNH/" target="_blank" title="Facebook Kami">
+                    <svg viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/zhafranprinting_23" target="_blank" title="Instagram Kami">
+                    <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </a>
+                <a href="https://wa.me/6285343556117" target="_blank" title="WhatsApp Kami" style="background: #25d366; border-color: #25d366;">
+                    <svg viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.682 2.472 2.562-.675c.993.551 2.128.879 3.286.878 3.181 0 5.767-2.587 5.768-5.766.001-3.181-2.584-5.768-5.765-5.768zm7.413 10.989c-1.307 1.92-3.376 3.058-5.606 3.058-3.901 0-7.076-3.175-7.077-7.077 0-1.922 1.163-4.146 3.078-5.453 1.307-.893 2.907-1.372 4.531-1.372 3.901 0 7.076 3.175 7.077 7.077.001 1.588-.501 3.22-1.396 4.57zm-13.523-2.315l-1.496 5.457 5.646-1.486c1.27.682 2.634 1.028 4.011 1.028 5.07 0 9.196-4.125 9.197-9.196.001-5.072-4.125-9.197-9.196-9.197-2.455 0-4.762.956-6.497 2.691-1.736 1.735-2.692 4.042-2.692 6.497-.001 1.415.372 2.834 1.088 4.206z"/></svg>
+                </a>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            &copy; 2026 Zhafran Website Studio. All Rights Reserved.
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6285343556117" target="_blank" class="wa-float" title="Chat dengan Kami">
+        <svg viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.682 2.472 2.562-.675c.993.551 2.128.879 3.286.878 3.181 0 5.767-2.587 5.768-5.766.001-3.181-2.584-5.768-5.765-5.768zm7.413 10.989c-1.307 1.92-3.376 3.058-5.606 3.058-3.901 0-7.076-3.175-7.077-7.077 0-1.922 1.163-4.146 3.078-5.453 1.307-.893 2.907-1.372 4.531-1.372 3.901 0 7.076 3.175 7.077 7.077.001 1.588-.501 3.22-1.396 4.57zm-13.523-2.315l-1.496 5.457 5.646-1.486c1.27.682 2.634 1.028 4.011 1.028 5.07 0 9.196-4.125 9.197-9.196.001-5.072-4.125-9.197-9.196-9.197-2.455 0-4.762.956-6.497 2.691-1.736 1.735-2.692 4.042-2.692 6.497-.001 1.415.372 2.834 1.088 4.206z"/></svg>
+    </a>
+
+</body>
+</html>
